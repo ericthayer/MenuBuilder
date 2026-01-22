@@ -1,0 +1,7 @@
+{
+  "name": "Pasta For The People - Digital Menu",
+  "description": "An accessible, high-fidelity digital reproduction of the Pasta For The People menu, featuring AI-powered food image generation, editing, and a culinary assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
